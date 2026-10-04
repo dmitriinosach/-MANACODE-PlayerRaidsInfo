@@ -1,0 +1,591 @@
+{
+  "format": 13,
+  "baked": "2026-12-05T18:12:45Z",
+  "season": 8,
+  "seasons": [
+    8,
+    7,
+    6,
+    5,
+    4
+  ],
+  "zones": {
+    "icc": {
+      "title": "ЦЛК",
+      "bosses": [
+        "marrowgar",
+        "deathwhisper",
+        "saurfang",
+        "festergut",
+        "rotface",
+        "putricide",
+        "council",
+        "lanathel",
+        "valithria",
+        "sindragosa",
+        "lichking"
+      ]
+    },
+    "rs": {
+      "title": "РС",
+      "bosses": [
+        "halion"
+      ]
+    },
+    "toc": {
+      "title": "ИВК",
+      "bosses": [
+        "northrendbeasts",
+        "jaraxxus",
+        "champions",
+        "valkyr",
+        "anubarak"
+      ]
+    }
+  },
+  "modes": [
+    {
+      "id": "icc25h",
+      "zone": "icc",
+      "size": 25,
+      "diff": "h",
+      "title": "ЦЛК 25 гер",
+      "flag": "u"
+    },
+    {
+      "id": "icc25n",
+      "zone": "icc",
+      "size": 25,
+      "diff": "n",
+      "title": "ЦЛК 25 об",
+      "flag": "u"
+    },
+    {
+      "id": "icc10h",
+      "zone": "icc",
+      "size": 10,
+      "diff": "h",
+      "title": "ЦЛК 10 гер",
+      "flag": "u"
+    },
+    {
+      "id": "icc10n",
+      "zone": "icc",
+      "size": 10,
+      "diff": "n",
+      "title": "ЦЛК 10 об",
+      "flag": "u"
+    },
+    {
+      "id": "rs25h",
+      "zone": "rs",
+      "size": 25,
+      "diff": "h",
+      "title": "РС 25 гер"
+    },
+    {
+      "id": "rs25n",
+      "zone": "rs",
+      "size": 25,
+      "diff": "n",
+      "title": "РС 25 об"
+    },
+    {
+      "id": "rs10h",
+      "zone": "rs",
+      "size": 10,
+      "diff": "h",
+      "title": "РС 10 гер"
+    },
+    {
+      "id": "rs10n",
+      "zone": "rs",
+      "size": 10,
+      "diff": "n",
+      "title": "РС 10 об"
+    },
+    {
+      "id": "toc25h",
+      "zone": "toc",
+      "size": 25,
+      "diff": "h",
+      "title": "ИВК 25 гер"
+    },
+    {
+      "id": "toc25n",
+      "zone": "toc",
+      "size": 25,
+      "diff": "n",
+      "title": "ИВК 25 об"
+    },
+    {
+      "id": "toc10h",
+      "zone": "toc",
+      "size": 10,
+      "diff": "h",
+      "title": "ИВК 10 гер"
+    },
+    {
+      "id": "toc10n",
+      "zone": "toc",
+      "size": 10,
+      "diff": "n",
+      "title": "ИВК 10 об"
+    }
+  ],
+  "files": [
+    {
+      "path": "Players.lua",
+      "kind": "players",
+      "rows": 83984,
+      "bytes": 14470044,
+      "sha256": "fcbbb2a606a4d06e3aaf7964273fa5a4c23d62dc9a32c6812d9d1acf68a9d3ec",
+      "zip": "v13/players.zip",
+      "zipBytes": 3238825
+    },
+    {
+      "path": "s8.lua",
+      "kind": "season",
+      "season": 8,
+      "rows": 6535,
+      "complete": true,
+      "bytes": 691417,
+      "sha256": "0bcc99e4ca630ee39a516323dc6590c9f7069df810df0449f95e6ecbbbe025e7",
+      "zip": "v13/s8.zip",
+      "zipBytes": 142689
+    },
+    {
+      "path": "s8_icc25h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "icc",
+      "mode": "icc25h",
+      "rows": 1336,
+      "raids": 51,
+      "complete": true,
+      "bytes": 207449,
+      "sha256": "5c83bcef87dee4fdf773b9692067887ce9c5f2980d89bb3d533d126745e3bee6",
+      "zip": "v13/s8_icc25h.zip",
+      "zipBytes": 51724
+    },
+    {
+      "path": "s8_icc25n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "icc",
+      "mode": "icc25n",
+      "rows": 2352,
+      "raids": 88,
+      "complete": true,
+      "bytes": 463662,
+      "sha256": "94ec83775534c0d49288292f05ac80b2875ff7eb12d55ee79ba8376b36db5e04",
+      "zip": "v13/s8_icc25n.zip",
+      "zipBytes": 113552
+    },
+    {
+      "path": "s8_icc10h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "icc",
+      "mode": "icc10h",
+      "rows": 441,
+      "raids": 39,
+      "complete": true,
+      "bytes": 72158,
+      "sha256": "9f171592e5b87f5211e5b6093abc046c221306d97bee3d347243c52276ad7bdb",
+      "zip": "v13/s8_icc10h.zip",
+      "zipBytes": 19483
+    },
+    {
+      "path": "s8_icc10n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "icc",
+      "mode": "icc10n",
+      "rows": 1277,
+      "raids": 117,
+      "complete": true,
+      "bytes": 221073,
+      "sha256": "5980d6bb3638f0be4b20dfb6e9a31c89e1626af9649b8f590338cf27af9c2fb4",
+      "zip": "v13/s8_icc10n.zip",
+      "zipBytes": 57035
+    },
+    {
+      "path": "s8_rs25h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "rs",
+      "mode": "rs25h",
+      "rows": 650,
+      "raids": 26,
+      "complete": true,
+      "bytes": 36201,
+      "sha256": "a5661fc519a5982c12d26e828bc70c6515bf53e6a8aa22226965fbce6b03b13b",
+      "zip": "v13/s8_rs25h.zip",
+      "zipBytes": 9618
+    },
+    {
+      "path": "s8_rs25n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "rs",
+      "mode": "rs25n",
+      "rows": 1782,
+      "raids": 72,
+      "complete": true,
+      "bytes": 96921,
+      "sha256": "ea2305c200f50d61f58c12769eee588095ec0c07eacf691f442d4ddfa3fcf162",
+      "zip": "v13/s8_rs25n.zip",
+      "zipBytes": 24113
+    },
+    {
+      "path": "s8_rs10h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "rs",
+      "mode": "rs10h",
+      "rows": 20,
+      "raids": 2,
+      "complete": true,
+      "bytes": 1510,
+      "sha256": "2184769a054d9def5e24cad463ac0a13a21a14fad8f0eb1de249abe9e67e7198",
+      "zip": "v13/s8_rs10h.zip",
+      "zipBytes": 792
+    },
+    {
+      "path": "s8_rs10n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "rs",
+      "mode": "rs10n",
+      "rows": 210,
+      "raids": 21,
+      "complete": true,
+      "bytes": 12568,
+      "sha256": "11b428d91cd69983c12046cb73c9831b6b5514369226563fe6cff6a8da52a939",
+      "zip": "v13/s8_rs10n.zip",
+      "zipBytes": 3805
+    },
+    {
+      "path": "s8_toc25h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "toc",
+      "mode": "toc25h",
+      "rows": 280,
+      "raids": 11,
+      "complete": true,
+      "bytes": 32941,
+      "sha256": "9d3ddc67d359a398fa290b34787b8a553528f57e83e5592023a6f8b6589ce67e",
+      "zip": "v13/s8_toc25h.zip",
+      "zipBytes": 8822
+    },
+    {
+      "path": "s8_toc25n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "toc",
+      "mode": "toc25n",
+      "rows": 652,
+      "raids": 26,
+      "complete": true,
+      "bytes": 81098,
+      "sha256": "8cd3293500e85465a04ed5865bb1b39afb2f5f805621fa112af0c7171e3e3095",
+      "zip": "v13/s8_toc25n.zip",
+      "zipBytes": 20427
+    },
+    {
+      "path": "s8_toc10h.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "toc",
+      "mode": "toc10h",
+      "rows": 70,
+      "raids": 7,
+      "complete": true,
+      "bytes": 9701,
+      "sha256": "18e9fc34ff7f6f7597f5380ff7e03970d153abf881234233c713ad212e0f0133",
+      "zip": "v13/s8_toc10h.zip",
+      "zipBytes": 2917
+    },
+    {
+      "path": "s8_toc10n.lua",
+      "kind": "mode",
+      "season": 8,
+      "zone": "toc",
+      "mode": "toc10n",
+      "rows": 453,
+      "raids": 45,
+      "complete": true,
+      "bytes": 59609,
+      "sha256": "37456a43e9321d2cf00ff945f9a6343e0b8ae0b33b461b344ece3e66a413828c",
+      "zip": "v13/s8_toc10n.zip",
+      "zipBytes": 15906
+    },
+    {
+      "path": "s7.lua",
+      "kind": "season",
+      "season": 7,
+      "rows": 62760,
+      "complete": true,
+      "bytes": 11777440,
+      "sha256": "59cd721b454a1aa63dd6bba2f080209b5419074f328e31c645dd094e38db8c4e",
+      "zip": "v13/s7.zip",
+      "zipBytes": 3114700
+    },
+    {
+      "path": "s7_icc25h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "icc",
+      "mode": "icc25h",
+      "rows": 26803,
+      "raids": 5145,
+      "complete": true,
+      "bytes": 15220753,
+      "sha256": "4db8aa4deae12f63213fa8602c7eeb35a677673114f3e64a400d44434179d890",
+      "zip": "v13/s7_icc25h.zip",
+      "zipBytes": 5663548
+    },
+    {
+      "path": "s7_icc25n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "icc",
+      "mode": "icc25n",
+      "rows": 46216,
+      "raids": 8537,
+      "complete": true,
+      "bytes": 28807125,
+      "sha256": "faf2e24ed3c90484c6c28919ea8aed116ad1211fe89435bad8b7c876a80311b9",
+      "zip": "v13/s7_icc25n.zip",
+      "zipBytes": 10785195
+    },
+    {
+      "path": "s7_icc10h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "icc",
+      "mode": "icc10h",
+      "rows": 16475,
+      "raids": 3755,
+      "complete": true,
+      "bytes": 4792891,
+      "sha256": "13742d3b86fb758ff2f57d7779662972bbff9b1578510a5fb942b648b9ea54ac",
+      "zip": "v13/s7_icc10h.zip",
+      "zipBytes": 1676657
+    },
+    {
+      "path": "s7_icc10n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "icc",
+      "mode": "icc10n",
+      "rows": 39705,
+      "raids": 12791,
+      "complete": true,
+      "bytes": 15478724,
+      "sha256": "468dd10920c50bb889d36b757eff2085576f58ef3c142dd35685cd1bc0450769",
+      "zip": "v13/s7_icc10n.zip",
+      "zipBytes": 5580434
+    },
+    {
+      "path": "s7_rs25h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "rs",
+      "mode": "rs25h",
+      "rows": 12935,
+      "raids": 2928,
+      "complete": true,
+      "bytes": 2343314,
+      "sha256": "b3383e1426b0d543058954f08c61099d5d41e9db60404a2227219ac131218d0f",
+      "zip": "v13/s7_rs25h.zip",
+      "zipBytes": 806842
+    },
+    {
+      "path": "s7_rs25n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "rs",
+      "mode": "rs25n",
+      "rows": 34405,
+      "raids": 6984,
+      "complete": true,
+      "bytes": 5501070,
+      "sha256": "ada02894aae536c8f6a1eea6ca348f925e7ddf61abb79331b5c1a74fca0154dd",
+      "zip": "v13/s7_rs25n.zip",
+      "zipBytes": 1925994
+    },
+    {
+      "path": "s7_rs10h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "rs",
+      "mode": "rs10h",
+      "rows": 1448,
+      "raids": 216,
+      "complete": true,
+      "bytes": 106346,
+      "sha256": "faef110683c3474a8d9bdceb8d67ca4b289f5582b4f942ea4ecb5b07e13a9481",
+      "zip": "v13/s7_rs10h.zip",
+      "zipBytes": 32180
+    },
+    {
+      "path": "s7_rs10n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "rs",
+      "mode": "rs10n",
+      "rows": 10310,
+      "raids": 1904,
+      "complete": true,
+      "bytes": 866262,
+      "sha256": "bc685cd009f5e46bc46f543cbc4a5b060aab735fbd61ca028802c79128aadedf",
+      "zip": "v13/s7_rs10n.zip",
+      "zipBytes": 275145
+    },
+    {
+      "path": "s7_toc25h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "toc",
+      "mode": "toc25h",
+      "rows": 7674,
+      "raids": 784,
+      "complete": true,
+      "bytes": 1724123,
+      "sha256": "b527e9842082a3a6b9acf5894ac7265631a96db1d428897fa57f90c742ff2908",
+      "zip": "v13/s7_toc25h.zip",
+      "zipBytes": 610555
+    },
+    {
+      "path": "s7_toc25n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "toc",
+      "mode": "toc25n",
+      "rows": 28645,
+      "raids": 3086,
+      "complete": true,
+      "bytes": 6587444,
+      "sha256": "0156909590f104f5f59346fc969c779087c3be13a3bb7a6c20b6095254ff1e04",
+      "zip": "v13/s7_toc25n.zip",
+      "zipBytes": 2354680
+    },
+    {
+      "path": "s7_toc10h.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "toc",
+      "mode": "toc10h",
+      "rows": 7347,
+      "raids": 1233,
+      "complete": true,
+      "bytes": 1286172,
+      "sha256": "3d4f5f1303efad9e93a1df3f0f2b783fdc6dd2b624ebdf3bcfeee2caf4e67cbd",
+      "zip": "v13/s7_toc10h.zip",
+      "zipBytes": 426102
+    },
+    {
+      "path": "s7_toc10n.lua",
+      "kind": "mode",
+      "season": 7,
+      "zone": "toc",
+      "mode": "toc10n",
+      "rows": 20201,
+      "raids": 3901,
+      "complete": true,
+      "bytes": 3795407,
+      "sha256": "5643a6a38008b3993fb05654704396c125fdea583feec2780b0a6779c19b6065",
+      "zip": "v13/s7_toc10n.zip",
+      "zipBytes": 1283409
+    },
+    {
+      "path": "s6.lua",
+      "kind": "season",
+      "season": 6,
+      "rows": 22573,
+      "complete": true,
+      "bytes": 2976941,
+      "sha256": "1c5f8d0db203093b92fd91027f34dbd43a992048873460dbf723ab8eaff72d40",
+      "zip": "v13/s6.zip",
+      "zipBytes": 755508
+    },
+    {
+      "path": "s6_icc25h.lua",
+      "kind": "mode",
+      "season": 6,
+      "zone": "icc",
+      "mode": "icc25h",
+      "rows": 22573,
+      "raids": 4118,
+      "complete": true,
+      "bytes": 11765197,
+      "sha256": "e8c6c0d19040951d0b6465c91c8df8d1298e9003e00490ef0da250f541f902a5",
+      "zip": "v13/s6_icc25h.zip",
+      "zipBytes": 4394559
+    },
+    {
+      "path": "s5.lua",
+      "kind": "season",
+      "season": 5,
+      "rows": 21468,
+      "complete": true,
+      "bytes": 2894117,
+      "sha256": "c014a9d52674148b1570d8cfeef4e15b41e13e26e9bfc0fcd66c96d6798aa62d",
+      "zip": "v13/s5.zip",
+      "zipBytes": 745595
+    },
+    {
+      "path": "s5_icc25h.lua",
+      "kind": "mode",
+      "season": 5,
+      "zone": "icc",
+      "mode": "icc25h",
+      "rows": 21468,
+      "raids": 4519,
+      "complete": true,
+      "bytes": 13276215,
+      "sha256": "5e7984121f6b0c7cf2e80ccf79b335a3860ceb97492333a9d837eaf6f07ec7ed",
+      "zip": "v13/s5_icc25h.zip",
+      "zipBytes": 5050385
+    },
+    {
+      "path": "s4.lua",
+      "kind": "season",
+      "season": 4,
+      "rows": 19379,
+      "complete": true,
+      "bytes": 2476899,
+      "sha256": "7b180ca1dee58cebb7002dbd88cc3a1251ac34223b982715076575b14272cd7f",
+      "zip": "v13/s4.zip",
+      "zipBytes": 624709
+    },
+    {
+      "path": "s4_icc25h.lua",
+      "kind": "mode",
+      "season": 4,
+      "zone": "icc",
+      "mode": "icc25h",
+      "rows": 19379,
+      "raids": 3926,
+      "complete": true,
+      "bytes": 9991176,
+      "sha256": "5aeacc546ecdd3c08249256baa614e624c9cace333c140cb088b236b784d3fbd",
+      "zip": "v13/s4_icc25h.zip",
+      "zipBytes": 3822559
+    }
+  ],
+  "bundle": {
+    "zip": "v13/all.zip",
+    "zipBytes": 53637760
+  },
+  "gm": {
+    "v": 1,
+    "zip": "gm/gm.zip",
+    "zipBytes": 848957,
+    "keyId": "9b5bff33",
+    "baked": "2026-12-05T18:08:34Z"
+  }
+}
